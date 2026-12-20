@@ -34,7 +34,3 @@ contactContainer.append(...boxes);
 
 
 
-
-
-
-
